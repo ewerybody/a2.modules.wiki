@@ -6,4 +6,5 @@ a2 currently supports the following Modules:
 ### Pending Modules
 
 The following Modules are not yet available for a2:
-* [Hotstrings](https://github.com/ewerybody/a2.modules/wiki/Hotstrings)
+* [Hotstrings](https://github.com/ewerybody/a2.modules/wiki/Hotstrings) _In dev_
+* [FileRenamer](https://github.com/ewerybody/a2.modules/wiki/FileRenamer) _In dev_
