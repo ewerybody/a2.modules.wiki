@@ -1,5 +1,15 @@
 ## Automatic HotStrings
 
+#### Humans
+##### Author
+* Wolfgang Reszel
+
+#### Version
+1.41
+
+#### Copyright
+2008 Heise Zeitschriften Verlag GmbH & Co. KG
+
 ### Description
 Automate the replacement of predefined strings.
 
