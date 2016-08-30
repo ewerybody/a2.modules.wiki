@@ -11,3 +11,4 @@ The following Modules are not yet available for a2:
 * [FileRenamer](https://github.com/ewerybody/a2.modules/wiki/FileRenamer) - _In dev_
 * [FilePaste](https://github.com/ewerybody/a2.modules/wiki/FilePaste) - _In dev_
 * [Surrounder](https://github.com/ewerybody/a2.modules/wiki/Surrounder) - _In dev_
+* [Screenshots](https://github.com/ewerybody/a2.modules/wiki/Screenshots) - _In dev_
