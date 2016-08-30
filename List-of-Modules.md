@@ -8,6 +8,7 @@ a2 currently supports the following Modules:
 * [commandLine](https://github.com/ewerybody/a2.modules/wiki/commandLine)
 * [getWinfo](https://github.com/ewerybody/a2.modules/wiki/getWinfo)
 * [texTools](https://github.com/ewerybody/a2.modules/wiki/texTools)
+* [webTools](https://github.com/ewerybody/a2.modules/wiki/webTools)
 
 ### Pending Modules
 
