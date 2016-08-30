@@ -5,6 +5,7 @@ a2 currently supports the following Modules:
 * [CharacterAid](https://github.com/ewerybody/a2.modules/wiki/CharacterAid)
 * [ExplorerHotkeys](https://github.com/ewerybody/a2.modules/wiki/ExplorerHotkeys)
 * [Slasher](https://github.com/ewerybody/a2.modules/wiki/SlasherSlasher)
+* [commandLine](https://github.com/ewerybody/a2.modules/wiki/commandLine)
 
 ### Pending Modules
 
