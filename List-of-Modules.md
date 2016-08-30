@@ -1,7 +1,7 @@
 ### Available Modules
 
 a2 currently supports the following Modules:
-* lorem
+* [CalculAid](https://github.com/ewerybody/a2.modules/wiki/CalculAid)
 
 ### Pending Modules
 
