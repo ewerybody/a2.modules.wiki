@@ -7,6 +7,7 @@ a2 currently supports the following Modules:
 * [Slasher](https://github.com/ewerybody/a2.modules/wiki/SlasherSlasher)
 * [commandLine](https://github.com/ewerybody/a2.modules/wiki/commandLine)
 * [getWinfo](https://github.com/ewerybody/a2.modules/wiki/getWinfo)
+* [texTools](https://github.com/ewerybody/a2.modules/wiki/texTools)
 
 ### Pending Modules
 
