@@ -9,6 +9,7 @@ a2 currently supports the following Modules:
 * [getWinfo](https://github.com/ewerybody/a2.modules/wiki/getWinfo)
 * [texTools](https://github.com/ewerybody/a2.modules/wiki/texTools)
 * [webTools](https://github.com/ewerybody/a2.modules/wiki/webTools)
+* [winr](https://github.com/ewerybody/a2.modules/wiki/winr)
 
 ### Pending Modules
 
