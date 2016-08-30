@@ -9,3 +9,4 @@ The following Modules are not yet available for a2:
 * [Hotstrings](https://github.com/ewerybody/a2.modules/wiki/Hotstrings) - _In dev_
 * [ComfortResize](https://github.com/ewerybody/a2.modules/wiki/ComfortResize) - _In dev_
 * [FileRenamer](https://github.com/ewerybody/a2.modules/wiki/FileRenamer) - _In dev_
+* [FilePaste](https://github.com/ewerybody/a2.modules/wiki/FilePaste) - _In dev_
