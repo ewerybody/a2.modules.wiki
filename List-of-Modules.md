@@ -2,6 +2,7 @@
 
 a2 currently supports the following Modules:
 * [CalculAid](https://github.com/ewerybody/a2.modules/wiki/CalculAid)
+* [CharacterAid](https://github.com/ewerybody/a2.modules/wiki/CharacterAid)
 
 ### Pending Modules
 
