@@ -1,4 +1,11 @@
-## Automatic HotStrings
+## HotStrings
+
+HotStrings from a2.modules is a user interface for managing typing activated string replacements or more:
+
+from [the original Autohotkey Hotstrings documentation](https://autohotkey.com/docs/Hotstrings.htm): 
+> Although hotstrings are mainly used to expand abbreviations as you type them (auto-replace), they can also be used to launch any scripted action. In this respect, they are similar to hotkeys except that they are typically composed of more than one character (that is, a string).
+
+This module is currently in development.
 
 #### Humans
 ##### Author
