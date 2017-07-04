@@ -10,7 +10,7 @@
 #### Copyright
 
 ### Description
-Super Windows+R that checks your selection and opens up according Browsers with the given locations/urls.
+Super <kbd>Windows</kbd>+<kbd>R</kbd> that checks your selection and opens up according Browsers with the given locations/urls.
 
 ### Features
 <kbd>Win</kbd> + <kbd>R</kbd> allows special handling for:
