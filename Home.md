@@ -9,6 +9,7 @@
 * [gtranslate](https://github.com/ewerybody/a2.modules/wiki/gtranslate)
 * [Slasher](https://github.com/ewerybody/a2.modules/wiki/SlasherSlasher)
 * [tastatur](https://github.com/ewerybody/a2.modules/wiki/tastatur)
+* [TestAHK](https://github.com/ewerybody/a2.modules/wiki/TestAHK)
 * [webTools](https://github.com/ewerybody/a2.modules/wiki/webTools)
 * [winr](https://github.com/ewerybody/a2.modules/wiki/winr)
 
