@@ -1,0 +1,15 @@
+PastePlain combines functionality regarding on what you have in your clipboard:
+* paste text without formatting
+* paste file paths or base names
+
+The standard Hotkey is: <kbd>Win</kbd> + <kbd>V</kbd>
+
+
+With some **formatted text** it allows to just paste **without the formatting**:
+
+![](https://i.imgur.com/IJNJiEG.gif)
+
+With **copied files** it enables you to **paste paths** or just the **short names**:
+
+![](https://i.imgur.com/x3WxNCA.gif)
+
