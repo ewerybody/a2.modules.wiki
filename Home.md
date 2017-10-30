@@ -7,6 +7,7 @@
 * [Hotstrings](https://github.com/ewerybody/a2.modules/wiki/Hotstrings)
 * [getWinfo](https://github.com/ewerybody/a2.modules/wiki/getWinfo)
 * [gtranslate](https://github.com/ewerybody/a2.modules/wiki/gtranslate)
+* [PastePlain](https://github.com/ewerybody/a2.modules/wiki/PastePlain)
 * [Slasher](https://github.com/ewerybody/a2.modules/wiki/SlasherSlasher)
 * [tastatur](https://github.com/ewerybody/a2.modules/wiki/tastatur)
 * [TestAHK](https://github.com/ewerybody/a2.modules/wiki/TestAHK)
