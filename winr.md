@@ -1,13 +1,7 @@
 ## <Subtitle>
 
-#### Humans
-##### Author
-* eRiC
-
 #### Version
 0.1
-
-#### Copyright
 
 ### Description
 Super <kbd>Windows</kbd>+<kbd>R</kbd> that checks your selection and opens up according Browsers with the given locations/urls.
@@ -22,3 +16,7 @@ Super <kbd>Windows</kbd>+<kbd>R</kbd> that checks your selection and opens up ac
 ### Examples
 
 ### Important Links
+
+#### Humans
+##### Author
+* eRiC
