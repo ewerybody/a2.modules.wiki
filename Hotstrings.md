@@ -155,8 +155,6 @@ replace **greeting** with `Dear Sir or Madam{Left 13}+{Right 13}`
 replace **address** with `first name{Tab}last name{Tab}street{Tab}location`
 replace **btw** with `By the way`
 
-### Important Links
+### More Links
 * http://www.autohotkey.com/docs/commands/Send.htm
 * http://www.autohotkey.com/docs/commands/SendMode.htm
-* http://tinyurl.com/43vbda (German)
-* http://www.heise.de/software/download/special/activaid_forte/10_11 (German)
