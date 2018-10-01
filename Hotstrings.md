@@ -4,7 +4,7 @@ from [the original Autohotkey Hotstrings documentation](https://autohotkey.com/d
 > Although hotstrings are mainly used to expand abbreviations as you type them (auto-replace), they can also be used to launch any scripted action. In this respect, they are similar to hotkeys except that they are typically composed of more than one character (that is, a string).
 
 In the **simplest form** a replacement is triggered by typing a new abbreviation word and "ending" it.<br>
-That's usually a press of <kbd>Space</kbd> or <kbd>Enter</kbd> but also any puntuation.
+That's usually a press of <kbd>Space</kbd> or <kbd>Enter</kbd> but also by any punctuation.
 
 ### Options:
 
