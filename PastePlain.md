@@ -1,4 +1,4 @@
-PastePlain combines functionality regarding on what you have in your clipboard:
+[PastePlain](https://github.com/ewerybody/a2.modules/tree/master/PastePlain) combines functionality regarding on what you have in your clipboard:
 * paste text without formatting
 * paste file paths or base names
 
