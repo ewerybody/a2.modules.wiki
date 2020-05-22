@@ -14,3 +14,7 @@ Currenly this displays:
 - **version**: Version info of the executable
 - **controls**: Window controls information (if available)
 - **pos**: Window x, y position and dimensions
+
+
+> ![example](https://i.imgur.com/VL9TaJu.png)
+
