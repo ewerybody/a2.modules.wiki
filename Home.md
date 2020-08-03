@@ -4,6 +4,7 @@
 
 #### kind of stable:
 * [CalculAid](https://github.com/ewerybody/a2.modules/wiki/CalculAid)
+* [ComfortResize](https://github.com/ewerybody/a2.modules/wiki/ComfortResize)
 * [Hotstrings](https://github.com/ewerybody/a2.modules/wiki/Hotstrings)
 * [getWinfo](https://github.com/ewerybody/a2.modules/wiki/getWinfo)
 * [gtranslate](https://github.com/ewerybody/a2.modules/wiki/gtranslate)
@@ -21,7 +22,6 @@
 * [texTools](https://github.com/ewerybody/a2.modules/wiki/texTools)
 
 #### to be done:
-* [ComfortResize](https://github.com/ewerybody/a2.modules/wiki/ComfortResize) - _In dev_
 * [FileRenamer](https://github.com/ewerybody/a2.modules/wiki/FileRenamer) - _In dev_
 * [FilePaste](https://github.com/ewerybody/a2.modules/wiki/FilePaste) - _In dev_
 * [Surrounder](https://github.com/ewerybody/a2.modules/wiki/Surrounder) - _In dev_
