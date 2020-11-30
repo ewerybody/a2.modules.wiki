@@ -1,6 +1,6 @@
 ## A module to support **german users** on **english keyboards**.
 
-Of course we have **ümäuts** in german. And of course these don't exist on a usual `qwerty` keyboard. But not only these!
+Of course we have **ümläuts** in german. And of course these don't exist on a usual `qwerty` keyboard. But not only these!
 
 ### keys on their old places
 Some keys seem convenient on the place they just were on a "deutsche Tastatur" like:
