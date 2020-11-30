@@ -25,6 +25,8 @@
 * [texTools](../texTools)**
 * [KeyDisplay](../KeyDisplay)**
 
+** needs page created, * needs some love
+
 #### planned/to be done:
 * [FileRenamer](../FileRenamer) - _In dev_
 * [Surrounder](../Surrounder) - _In dev_
