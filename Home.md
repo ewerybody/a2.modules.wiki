@@ -17,7 +17,7 @@
 * [tastatur](../tastatur)
 * [TestAHK](../TestAHK)
 * [webTools](../webTools)**
-* [winr](../winr)*
+* [winr](winr)*
 
 #### work in progress:
 * [commandLine](../commandLine)**
