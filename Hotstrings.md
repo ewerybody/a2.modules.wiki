@@ -20,7 +20,7 @@ Pretty much whats [documented for the original functionality](https://autohotkey
 
 * **Mode**
   * **a2 default** escape "!+^#"' - To type more easily in the Hotstrings user interface [these modifier symbols](https://autohotkey.com/docs/commands/Send.htm#specialchars) are escaped for you in the background but commands like `{Enter}` will still work.
-  * **Execute as Autohotkey code** - Will run the replacement string Autohotkey. Can also be multiple lines.<br>
+  * **Execute as Autohotkey code** - Will run the replacement string as Autohotkey script. Can also be multiple lines.<br>
     **Be careful!** Invalid code will prevent the reloading of the a2 runtime!<br>
     But you'll be back online as soon as your code is fixed!
   * **Let !+^# press Alt, Shift, Ctrl, Win** - The actual original mode of Hotstrings.
