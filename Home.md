@@ -1,28 +1,9 @@
 ### Available Modules
 
-**a2.modules** currently comes with a bunch of modules that are still in development. Some can be considered stable tho. Others need a little more love.
+<kbd>WIP!</kbd> This list is currently being moved out of the wiki to have the files within the repository.\
+See: https://github.com/ewerybody/a2.modules#a2modules
 
-#### kind of stable:
-* [CalculAid](CalculAid)**
-* [ComfortResize](ComfortResize)*
-* [DetailsPopup](DetailsPopup)**
-* [ExplorerCreateFile](ExplorerCreateFile)**
-* [ExplorerHotkeys](ExplorerHotkeys)**
-* [getWinfo](getWinfo)
-* [gtranslate](gtranslate)**
-* [Hotstrings](Hotstrings)
-* [PastePlain](PastePlain)
-* [Slasher](SlasherSlasher)**
-* [tastatur](tastatur)
-* [TestAHK](TestAHK)
-* [webTools](webTools)**
-* [winr](winr)*
-
-#### work in progress:
-* [commandLine](commandLine)**
-* [texTools](texTools)**
-
-** needs page created, * needs some love
+...
 
 #### planned/to be done:
 * [FileRenamer](FileRenamer) - _In dev_
